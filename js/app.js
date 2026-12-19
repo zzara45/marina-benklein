@@ -570,7 +570,7 @@ function ball(t){
   gc.fillRect(cx-radius*1.53,cy-radius*1.53,radius*3.06,radius*3.06)
   gc.globalAlpha=1
  }
- const protect=wheelMode&&u>.1
+ const protect=(wheelMode||touchMode)&&u>.1
  if(protect){
    gc.save()
    const bounds=globe.getBoundingClientRect()
@@ -656,14 +656,14 @@ curtain.className='scroll-curtain'
 curtain.setAttribute('aria-hidden','true')
 curtain.innerHTML='<div class="veil-gold"></div><div class="veil-onyx"></div><span class="veil-title"></span>'
 document.body.append(curtain)
-// Wheel-driven glass fragments. Keep the original veil for touch and keyboard.
-let wheelMode=false, lastY=scrollY, travel=0, frame=0, lastTime=0, until=0
+// Touch and wheel particles share the same animation loop.
+let wheelMode=false, touchMode=false, lastY=scrollY, travel=0, frame=0, lastTime=0, until=0
 const glass=document.createElement('div')
 glass.className='edge-glass'
 glass.hidden=true
 glass.setAttribute('aria-hidden','true')
 document.body.append(glass)
-const pieces=Array.from({length:24},(_,i)=>{
+const pieces=Array.from({length:36},(_,i)=>{
  const node=document.createElement('i')
  glass.append(node)
  return {node,right:i%2,phase:(Math.floor(i/2)+random()*.8)/12,
@@ -676,44 +676,54 @@ function stopGlass(){
 }
 function fall(now){
  frame=0
- if(!wheelMode||reduce.matches||state.busy||document.body.classList.contains('is-locked')||now>=until){
+ if((!wheelMode&&!touchMode)||reduce.matches||state.busy||document.body.classList.contains('is-locked')||now>=until){
    stopGlass();return
  }
  const dt=Math.min(.05,(now-lastTime)/1000)
  lastTime=now
  const H=innerHeight,W=document.documentElement.clientWidth
  const edge=Math.min(84,Math.max(20,W*.05))
- const fade=smooth(until-now,0,660)
- const skip=$$('.view.is-active :is(.marquee,.filmstrip,.cta-banner,.container > *,.hero__inner),.scroll-top.is-show,.footer').map(el=>el.getBoundingClientRect())
+ const fade=smooth(until-now,0,touchMode?1050:660)
+ const avoid=touchMode
+   ? '.view.is-active :is(.marquee,.cta-banner,.container > :not(.bento,.statement),.statement :is(.label,h2,p,a),.hero__inner,.hero,.filmstrip-head),.scroll-top.is-show,.footer'
+   : '.view.is-active :is(.marquee,.filmstrip,.cta-banner,.container > *,.hero__inner),.scroll-top.is-show,.footer'
+ const skip=$$(avoid).map(el=>el.getBoundingClientRect())
  const top=header.getBoundingClientRect().bottom
  const start=state.route==='home'?smooth(u,.31,.76):1
  glass.hidden=false
+ glass.classList.toggle('touch-glass',touchMode)
  glass.style.opacity=fade*start
- for(const p of pieces){
-   p.phase=(p.phase+dt*.175*p.speed)%1
+ for(const [i,p] of pieces.entries()){
+   if(i>=24&&!touchMode){p.node.style.opacity=0;continue}
+   p.phase=(p.phase+dt*(touchMode?.137:.175)*p.speed)%1
    const y=((p.phase+travel*p.speed)%1)*(H+60)-30
    const a=p.angle+y*.009
    const d=edge*(.5+.19*sin(a*1.35+p.angle))
-   const x=p.right?W-d:d
-   const size=Math.min(19,edge*.39)*p.size
+   const inside=touchMode && (i>=24||i%4<2)
+   const x=inside ? W*(.12+.76*((i*.618)%1)+.055*sin(a*.8)) : p.right?W-d:d
+   const size=touchMode ? (inside?10+10*p.size:Math.min(edge*.65,16)*(.55+.45*p.size)) : Math.min(19,edge*.39)*p.size
    let clear=Math.min(y-top,H-y)
    for(const box of skip){
-     if(!box.width||box.right<x-size||box.left>x+size)continue
+     const margin=touchMode?size*.72:size
+     if(!box.width||box.right<x-margin||box.left>x+margin)continue
      clear=Math.min(clear,Math.max(box.top-y,y-box.bottom))
    }
-   const alpha=smooth(clear,size+3,size+32)*(.48+.42*abs(cos(a)))
+   const alpha=(touchMode?smooth(clear,size*.74+1,size+10):smooth(clear,size+3,size+32))*(.48+.42*abs(cos(a)))*(inside?.8:1)
    p.node.style.opacity=alpha
-   if(alpha)p.node.style.transform='translate3d('+x+'px,'+y+'px,0) rotate('+a+'rad) scale('+(size/20)+') rotateY('+(a*1.7)+'rad)'
+   if(alpha)p.node.style.transform='translate3d('+x+'px,'+y+'px,0) rotate('+a+'rad) scale('+(size/20)+') rotateY('+(touchMode?1.12*sin(a*1.7):a*1.7)+'rad)'
  }
  frame=requestAnimationFrame(fall)
 }
 function onWheel(ev){
  if(ev.ctrlKey||!ev.deltaY||abs(ev.deltaY)<abs(ev.deltaX)||reduce.matches)return
+ touchMode=false
  wheelMode=true
  curtain.hidden=true
 }
-function resetMode(){
+function resetMode(ev){
+ touchMode=ev.type==="touchstart"||ev.pointerType==="touch"
  wheelMode=false
+ if(touchMode)return
  stopGlass()
  lastY=scrollY
 }
@@ -724,9 +734,9 @@ window.addEventListener('pointerdown',resetMode,true)
 window.addEventListener('scroll',()=>{
  const delta=scrollY-lastY
  lastY=scrollY
- if(!wheelMode||!delta||state.busy||reduce.matches)return
+ if((!wheelMode&&!touchMode)||!delta||state.busy||reduce.matches)return
  travel+=Math.min(.12,abs(delta)*.35/innerHeight)
- until=performance.now()+1200
+ until=performance.now()+(touchMode?2550:1200)
  if(!frame){
    lastTime=performance.now()
    frame=requestAnimationFrame(fall)

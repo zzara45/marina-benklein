@@ -1352,3 +1352,11 @@ body:not(.is-locked){overflow-x:clip}
 .edge-glass i:nth-child(3n){clip-path:polygon(10% 12%,95% 0,61% 100%)}
 .edge-glass i:nth-child(4n){clip-path:polygon(0 28%,95% 8%,78% 92%,8% 78%)}
 @media(prefers-reduced-motion:reduce){.edge-glass{display:none}}
+
+/* Real foreground layers occlude glass as it travels through the card gaps. */
+.edge-glass.touch-glass{z-index:1}
+.view .bento,.view .filmstrip{position:relative;z-index:2}
+.edge-glass.touch-glass i{
+ background:linear-gradient(132deg,#fff 6%,#bdb4af 14%,#fdfaf6 35%,#918989 48%,#fff 51%,#e0d9d4 70%,#a09997 93%);
+ box-shadow:inset 0 0 0 1px #fff9
+}
