@@ -1,490 +1,389 @@
-<!doctype html><html lang="ru"><head><meta name="description" content="Марина Бенкляйн — ведущая дней рождения, юбилеев, частных событий и свадеб в Москве и Подмосковье."><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Марина Бенкляйн • Ведущая частных событий и свадеб</title><style>@font-face{font-family:P;src:url(assets/prata.ttf)}
-@font-face{font-family:C;src:url(assets/type.ttf)}
-*{box-sizing:border-box}body{--ink:#191410;--iv:#f6f0e2;background:var(--ink);color:var(--iv);margin:0;font:16px/1.53 Arial,sans-serif}
-button,a,summary{cursor:pointer;color:inherit}button{border:none;background:none;padding:0}a{text-decoration:none}a:hover,summary:hover{opacity:.68}
-h1,h2,h3,figure,p{margin:0}h1,h2,h3,figcaption,.brand,footer div,.poster span{font:400 min(7.7vw,13svh)/1.07 P,serif;letter-spacing:-.06em}i{font:italic 1.15em/.72 C,serif;letter-spacing:-.055em}small,.small,.cue,.times{font:11px/1.6 Arial;text-transform:uppercase;letter-spacing:.17em}
-p{max-width:37ch;text-wrap:pretty}h1,h2,h3{margin:3.6vh 0}header,.row,.times,footer{display:flex;align-items:center;justify-content:space-between}
-header{position:fixed;inset:0 0 auto;padding:18px 5vw;z-index:20;background:linear-gradient(#171310ca,transparent);color:#fff8e9;font-size:14px;transition:background .3s,color .3s}
-header.dark{background:linear-gradient(#f6f0e2ed,transparent);color:var(--ink)}.brand{font-size:28px;letter-spacing:-.04em}nav{display:flex;gap:3vw}.pill,#brief button{background:var(--iv);color:var(--ink);border-radius:30px;padding:12px 21px}.dark .pill{background:var(--ink);color:white}
-#watch{position:fixed;bottom:4%;right:4%;z-index:22;display:flex;gap:10px;align-items:center;border:1px solid #e6d3ac88;border-radius:32px;padding:13px 20px;background:#191410c9;backdrop-filter:blur(12px);color:var(--iv)}.play{width:0;height:0;border-left:10px solid;border-top:6px solid transparent;border-bottom:6px solid transparent}.playing .play{width:10px;height:13px;border:solid;border-width:0 3px}
-.pin{height:100svh;position:sticky;top:0;overflow:hidden}.paper{color:var(--ink);background:var(--iv)}#story{height:370svh}
-#dinner,#faq,#brief,#rhythm .pin{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8vw;padding:9vw 7vw}#dinner a,.desc a{display:inline-block;margin-top:30px;border-bottom:1px solid;padding-bottom:4px;font-size:14px}.photo{height:78svh;overflow:hidden}.photo img,.frame img,.art img,.poster img,figure img{height:100%;width:100%;object-fit:cover}.photo img{height:132%}
-#sequence{height:330svh}.rail{display:flex;position:absolute;align-items:center;gap:3vw;top:48%;transform:translateY(-50%);padding:0 7vw;width:max-content}.lead{width:34vw}.lead h2{font-size:min(6.6vw,11svh)}figure{width:35vw}figure img{height:43svh;display:block;margin-bottom:3vh}figcaption{font-size:min(2.6vw,5vh);margin-bottom:14px}figure p{font-size:14px;color:#d6cbbd}.track{position:absolute;left:7%;bottom:8%;height:1px;width:62%;background:#fff3}.track div{width:100%;height:100%;background:#f1d4a3;transform-origin:left}
-#rhythm{height:180svh}#rhythm .pin{grid-template-columns:3fr 5fr;gap:5vw}output{font:36px C}.chart{background:repeating-linear-gradient(90deg,#a289612a 0 1px,transparent 1px 24.9%)}svg{display:block;width:100%}.times{margin-top:16px}
-#dance,#films{height:215svh}.frame{overflow:hidden}.frame img{object-position:58% 34%}.frame:after,.poster:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 35%,#160f09aa)}#dance h2{position:absolute;text-align:center;width:100%;top:52%;font-size:min(10vw,15vh)}
-#formats{height:225svh}#formats .pin>small,#films small{position:absolute;top:14%;left:7%}article{position:absolute;inset:20% 7% 10%;display:grid;grid-template-columns:44% 1fr;align-items:center;gap:7vw;pointer-events:none}article:not(:first-of-type){opacity:0}.art{position:relative;height:100%;overflow:hidden;min-height:0}article{grid-template-rows:100%}.desc h3{font-size:6vw}.desc small{color:#856737}
-.poster{position:relative;overflow:hidden;display:block;width:100%;aspect-ratio:9/16}.poster img{filter:saturate(.53)}.wide{position:absolute;inset:0;height:100%;aspect-ratio:auto}.poster span,.poster b{position:absolute;z-index:1}.poster span{bottom:8%;left:6%;font-size:28px}.wide span{font-size:7vw}.poster b{display:grid;place-items:center;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:60px;aspect-ratio:1;border:1px solid;border-radius:50%;backdrop-filter:blur(9px);font-size:0}.wide b{width:clamp(72px,8vw,130px)}.poster b:before{content:'';border-left:14px solid;border-top:9px solid transparent;border-bottom:9px solid transparent}.poster:hover b{background:#ffffff44}#films small{z-index:1;text-shadow:0 2px 6px black}
-#shorts{padding:10vw 6%;overflow:hidden}.row{margin-bottom:4vw;gap:12px}.row h3{font-size:5vw}.row a{font-size:14px}.shorts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw}.shorts button:last-child img{scale:1.76}.shorts button:nth-child(2) img{scale:1.1}.shorts button:first-child img{filter:grayscale(1)}
-dialog{background:var(--ink);color:white;border:0;padding:16px;max-width:98vw}dialog::backdrop{background:#100d0bef}dialog .row{margin:0 0 14px}dialog button{font-size:28px}iframe{display:block;border:none;width:min(90vw,140vh);aspect-ratio:16/9}iframe.vertical{aspect-ratio:9/16;width:min(84vw,44vh)}
-#faq h2,#brief h2{font-size:6.4vw}details{border-top:1px solid #19141044;padding:22px 0}details p{margin-top:18px}summary{font:26px C;list-style:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}#brief{background:linear-gradient(#19141099,#191410ed),url(assets/table.webp) center/cover}form{display:grid;gap:22px}input,select,textarea{display:block;width:100%;border:0;border-bottom:1px solid #fff6;color:white;background:#19141088;font:17px Arial;padding:12px}option{background:#191410}form button{justify-self:start}label{font-size:14px}footer{flex-wrap:wrap;padding:6vw 6vw 10vh;overflow:hidden}footer div{width:100%;font-size:25vw;text-align:center;line-height:1;margin-top:8vw}
-@media(max-width:760px){
-nav{display:none}.brand{font-size:22px}.pill{padding:10px 15px;font-size:13px}small,.small,.cue,.times{font-size:9px}#watch{font-size:12px;padding:12px 14px}.opening,.second{top:12%;width:86%}.opening h1{font-size:min(15vw,9svh);margin:18px 0}.opening p,.second p{font-size:14px;max-width:60%}.second h2{font-size:12vw;margin:16px 0}.second p{max-width:52%}.cue{font-size:8px}.pin h2,#dinner h2,#brief h2,#faq h2{font-size:12vw}#dinner,#faq,#brief,#rhythm .pin{grid-template-columns:1fr;padding:80px 7vw;gap:26px}.photo{height:45svh}.lead{width:72vw}.lead h2{font-size:14vw}.rail{gap:7vw}figure{width:80vw}figure img{height:48svh}figcaption{font-size:27px}.track{width:43%}#rhythm .pin{align-content:center}.chart{width:86vw}#dance h2{font-size:15vw}article{inset:17% 7% 5%;grid-template-columns:1fr;grid-template-rows:44% auto;gap:18px;align-content:start}.desc h3{font-size:9vw;margin:12px 0}.desc p{font-size:14px}.desc a{margin-top:14px}.wide span{font-size:10vw;bottom:15%}.shorts{grid-template-columns:1fr 1fr;gap:14px}.row h3{font-size:8vw}.row a{font-size:12px}#shorts{padding:17vw 6%}#formats .pin>small{top:12%}footer{font-size:14px}
-}
-@media(max-height:560px){.opening p,.second p,.cue,figure p{display:none}.opening,.second{top:24%}.opening h1,.second h2{font-size:12svh}article{display:flex}.art,.desc{width:48%}.desc h3{font-size:6svh}.desc p{font-size:12px}#rhythm .pin{display:flex;padding:5vw}#rhythm h2{font-size:10svh}.chart{width:50%}}
-header{transition:none}#watch.tiny .watchText{display:none}#watch.tiny{display:grid;place-items:center;width:44px;height:44px;padding:0}
-@media(max-width:760px){.opening p{max-width:51%}.opening{top:11%}.second{top:11%}.second p{font-size:13px}.cue{bottom:4%}#watch{bottom:3%}#dinner{padding-top:96px}.shorts .poster span{font-size:20px}}
-.arrow{display:inline-block;width:.58em;height:.58em;vertical-align:.1em;margin-left:.25em;border:solid currentColor;border-width:1px 1px 0 0;position:relative}.arrow:before{content:'';position:absolute;right:0;top:0;width:135%;height:1px;background:currentColor;transform:rotate(-45deg);transform-origin:right top}header:not(.dark) nav{text-shadow:0 1px 5px #140f0b,0 1px 8px #140f0b}
-#story{background:radial-gradient(ellipse at center,#2a211a 0%,#181411 45%,#100e0d 85%);touch-action:pan-y}
-#orbit,.headline,.chapter,.finale{position:absolute;inset:0;pointer-events:none}
-#orbit img{position:absolute;left:50%;top:50%;object-fit:cover;will-change:transform;box-shadow:0 10px 35px #0e080844}
-#orbit img:nth-child(9n+1){object-position:68% 32%}
-#orbit img:nth-child(9n+8),#orbit img:nth-child(9n+9),#orbit img:nth-child(9n+7),#orbit img:nth-child(9n+6),img[src*="assets/show"],figure:nth-of-type(n+3) img,.photo img,.poster img{filter:grayscale(1) sepia(.36)}
-.headline,.chapter,.finale{display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;z-index:5}
-.headline small,.chapter small{font-size:10px;color:#e3c9a9;letter-spacing:.23em}
-.headline h1,.chapter h2{font-size:min(5.15vw,8.4svh);margin:2.4vh 0 3vh;line-height:1.04}
-.headline i,.chapter i{font-size:1.09em;color:#f0d7b6}
-.writer{font:italic clamp(18px,1.65vw,34px)/1.2 C;color:#ffe9ce;height:1.3em}
-.writer b{display:inline-block;width:1px;height:.91em;background:currentColor;vertical-align:-.08em;margin-left:.12em}
-.chapter,.finale{opacity:0}.finale{justify-content:end;padding-bottom:13vh;background:linear-gradient(transparent 36%,#140d08c9)}.finale h2{font-size:min(6vw,10vh)}
-.cue{position:absolute;bottom:5%;left:5%;font-size:10px;z-index:7}
-.shorts{grid-template-columns:repeat(3,1fr)}.row h3{font-size:4.7vw}#shorts .poster img{filter:grayscale(1) sepia(.4)}.shorts button:first-child img{scale:1.1}.shorts button:nth-child(2) img{scale:1}
-footer div{font-size:21vw}#dance h2{text-align:left;padding-left:9vw}.frame img{object-position:66% 38%}
-@media(max-width:760px){.headline h1,.chapter h2{font-size:8.4vw;margin:17px 0 19px}.headline small,.chapter small{font-size:8px}.writer{font-size:4.1vw}.finale h2{font-size:9vw}.cue{font-size:8px}.shorts{gap:7px}.shorts b{width:38px}.shorts span{display:none}.row h3{font-size:7vw}footer{gap:14px}.row{flex-wrap:wrap}#dance h2{font-size:12vw}}
-@media(max-height:500px){.headline h1{font-size:7svh;margin:8px 0}.writer{font-size:15px}}
-.writer{font-size:clamp(21px,1.96vw,36px)}header{background:linear-gradient(#120e0bf2,transparent)}.headline small{font-size:11px}
-@media(max-width:760px){.writer{font-size:4.5vw}.headline small{font-size:9px}.headline h1{font-size:8vw}.headline{background:radial-gradient(ellipse 42% 18% at center,#1f1915 58%,transparent 100%)}}
-body{--ink:#493327;--iv:#fcf8f0;background:#f9f2e7}
-#story{color:var(--ink);background:#faf4ea}
-.veil,.veil:after{position:absolute;inset:0;pointer-events:none}
-.veil{background:url(assets/hall.webp) center/cover;filter:blur(3px) saturate(.62);opacity:.19}
-.veil:after{content:'';background:radial-gradient(ellipse at center,#fff9f0 1%,transparent 65%)}
-.headline,.chapter{background:none;color:#3e281c}
-.headline small,.chapter small,.writer{color:#654638}.writer b{background:#755032}
-.headline i,.chapter i{color:#8b5e3d}
-#orbit img{box-shadow:0 6px 24px #53341624}
-#orbit img:nth-child(n){filter:saturate(.85);object-position:center}
-#orbit img:nth-child(9n+6){object-position:67% center}
-.finale{color:var(--iv)}
-header.dark{background:linear-gradient(#fffaf2f7,#fffaf2bb 50%,transparent);color:var(--ink)}
-header.dark .pill,#watch,#brief button{background:#513b2e;color:#fffaf0;border:0}
-#dinner p+p{margin-top:16px}.photo img{filter:none}
-#formats{background:#f3e8d8}
-.tabs{position:absolute;top:12%;left:7%}
-.tabs,.choices{display:flex;gap:24px}.tabs button,.choices button{font:16px Arial;color:#826c57;padding:8px 0;border-bottom:1px solid transparent}
-button[aria-pressed=true]{color:var(--ink);border-color:currentColor}
-.desc strong{display:block;font:normal 23px/1.1 C;margin:0 0 14px}
-.desc h3{margin:18px 0 25px;font-size:min(5.5vw,10svh)}
-#work{padding:9vw 7vw;display:grid;grid-template-columns:42% 1fr;gap:7vw}#work h2{font-size:5.3vw}
-#work summary{display:flex;align-items:center;gap:18px}#work summary:after{margin-left:auto}
-#work p{margin-left:38px;max-width:46ch}#work small,small{color:#78583f}
-#sequence{background:#ecdcc7}figure p{color:#493327}figure:nth-of-type(n) img{filter:saturate(.8)}
-.track{background:#6e493525}.track div{background:#956741}
-#rhythm .pin{padding:6vw 7vw}.choices{margin-top:12px}
-#dance{background:#9a795d}.frame img{object-position:51% center}#dance h2{font-size:7vw;top:63%;text-shadow:0 3px 22px #24140766}
-#films{background:#8c725b}#films small,.finale small{color:white}.poster{color:var(--iv)}
-#shorts{padding:7vw 7vw;background:#f1e4d3}#brief{background:linear-gradient(100deg,#fcf8f1b3,#fffcf6ef 47%,#fffaf3f7),url(assets/letter.webp) center 63%/cover}
-input,select,textarea,option{background:#f9f0e683;color:#3a261c;border-color:#80573569}
-.inst{border-bottom:1px solid}footer{background:linear-gradient(#fffaf2e3,#fff9ecd1),url(assets/hall.webp) center/cover}
-footer div{font-size:20vw}
-@media(max-width:760px){#work{display:block;padding:70px 7vw}#work h2{font-size:11vw}#work summary{font-size:22px;gap:10px}#work p{margin-left:0}#work details{padding:16px 0}
-.tabs{top:10%}.tabs button,.choices button{font-size:14px}
-article{inset:17% 7% 3%;grid-template-rows:40% auto;gap:12px}.desc strong{font-size:19px;margin-bottom:8px}.desc h3{font-size:min(9vw,5.5svh);margin:7px 0 13px}.desc p{max-width:none;line-height:1.35}#rhythm .pin{padding:60px 7vw}#dance h2{font-size:12vw}#shorts{padding:75px 7vw}.row h3{margin:0 0 6px}.row{margin-bottom:24px}.shorts{grid-template-columns:repeat(3,1fr)}
-}
-@media(max-height:700px){.desc strong{display:none}.desc h3{font-size:min(6vh,8vw);margin:5px 0 10px}.desc a{margin-top:8px}.tabs{top:11%}article{inset:19% 7% 3%;grid-template-rows:35% auto}}
-@media(min-width:761px) and (max-height:700px){article{grid-template-rows:100%}}
-.frame{position:absolute;inset:0}.frame img{display:block}
-header.dark{background:linear-gradient(#fffaf2 0%,#fffaf2d9 35%,transparent 100%)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:12px}
-#work summary{justify-content:flex-start}
-#work summary:after,summary:after{flex:none}
-.choices button,.tabs button{color:#694830}
-.choices button[aria-pressed=true],.tabs button[aria-pressed=true]{color:#35241b}
-.cue{padding:7px 10px;background:#fcf8f0cd;border-radius:20px}
-@media(max-width:760px){header nav{display:flex}header nav a:not(:first-child){display:none}.brand{font-size:21px}.pill{font-size:12px;padding:10px 12px}.cue{left:2%}.desc p{max-width:40ch}.art img{object-position:center 40%}#dance h2{font-size:13vw}#shorts .poster b{width:36px}.row h3{margin-top:20px}.writer{font-size:4.7vw}}
-:root{--edge:max(5vw,env(safe-area-inset-left),env(safe-area-inset-right));--bar:76px}
-html{scroll-padding-top:0;overflow-x:clip}
-body{overflow-x:clip}
-header{padding:calc(12px + env(safe-area-inset-top)) var(--edge) 12px;min-height:var(--bar)}
-.brand{font-size:clamp(22px,2.1vw,38px);white-space:nowrap;letter-spacing:-.05em}
-.brand i{font-size:1.04em}
-#menu{display:none}
-header nav a,.tabs button,.choices button{display:inline-flex;align-items:center;min-height:44px}
-#watch{right:max(4%,env(safe-area-inset-right));bottom:max(3svh,calc(env(safe-area-inset-bottom) + 10px));min-height:44px}
-#watch:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #b47d41;outline-offset:4px}
-#story{touch-action:pan-y pinch-zoom}
-.headline h1{font-size:min(6.45vw,10.4svh);line-height:1.02;letter-spacing:-.058em;margin:2.4svh 0 3svh}
-.headline i{font-size:1.08em}
-.headline small{font-size:clamp(10px,.82vw,16px)}
-.writer{font-size:clamp(18px,2vw,40px);white-space:nowrap}
-.cue{bottom:max(4svh,calc(env(safe-area-inset-bottom) + 13px))}
-#orbit img[data-photo],img[data-photo]{object-position:var(--focus,center)!important}
-#dinner,#faq,#work,#brief,#shorts{padding-block:clamp(88px,8vw,180px)}
-#formats .tabs{top:max(calc(var(--bar) + 4px),10svh);z-index:3}
-#formats article{inset:max(calc(var(--bar) + 65px),20svh) 7% 7%;gap:5vw}
-#formats .desc h3{margin:12px 0 22px}
-#formats .desc a{margin-top:16px;min-height:36px}
-#work summary{font-size:clamp(22px,2.1vw,38px)}
-#work details{padding-block:clamp(14px,1.3vw,26px)}
-#work h2{font-size:min(4.8vw,95px)}
-#rhythm .pin{padding-block:var(--bar) 40px}
-#rhythm h2{font-size:min(7vw,12svh)}
-#rhythm .choices{gap:20px;flex-wrap:wrap}
-#shorts .poster{min-width:0}#films small{top:max(14%,var(--bar))}
-dialog{width:max-content;max-height:94dvh;padding:12px}dialog .row{margin:0 0 9px}dialog button{width:44px;height:40px}
-iframe{width:min(90vw,calc((92dvh - 80px)*1.7777))}iframe.vertical{width:min(86vw,calc((92dvh - 80px)*.5625))}
-footer div{font-size:9.2vw;line-height:1.2;white-space:nowrap;letter-spacing:-.06em}
-footer{padding-bottom:max(90px,12svh)}footer a{padding:10px 0}
-#brief :is(input,textarea,select){min-width:0;width:100%;font-size:17px}
-#brief :is(label,form),.chart,.desc,.art,#dinner>div,#faq>div{min-width:0}
-form button{min-height:46px}
-form:focus-within~button{display:none}
-body:has(form :focus) #watch{visibility:hidden}
-@media(min-width:1700px){
- body{font-size:clamp(18px,1.1vw,26px)}
- figure p,header,.row a,#brief label,#brief button,.tabs button,.choices button,#watch,.desc a,#dinner a{font-size:clamp(16px,1vw,23px)}
- small,.small,.times,.cue{font-size:clamp(12px,.72vw,18px)}
- summary,.desc strong{font-size:clamp(26px,1.7vw,42px)}
- #formats .desc h3{font-size:min(5.3vw,9.5svh)}
-}
-@media(max-width:1000px){
- :root{--bar:66px}
- header{gap:12px;padding-block:calc(8px + env(safe-area-inset-top)) 8px}
- header .pill{margin-left:auto;font-size:13px;padding:12px 14px;white-space:nowrap}
- #menu{order:3;display:grid;align-content:center;justify-items:center;gap:6px;min-width:44px;height:44px;margin-right:-8px}
- #menu span{background:currentColor;width:24px;height:1px}
- #menu[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
- #menu[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
- header nav{display:none}
- header.visible{color:var(--ink);background:var(--iv)}
- header.visible .pill{background:var(--ink);color:var(--iv)}
- header.visible nav{position:absolute;inset:100% 0 auto;display:flex;flex-direction:column;gap:0;max-height:calc(95dvh - var(--bar));overflow:auto;padding:6px var(--edge) 24px;background:var(--iv);box-shadow:0 14px 22px #35241518}
- header.visible nav a:nth-child(n){display:flex;border-top:1px solid #64483130;padding:12px 0;font:25px C}
- #formats .desc h3{font-size:min(6.1vw,7.7svh)}.desc strong{font-size:20px}
- #faq,#dinner,#work,#brief{gap:5vw}
- #rhythm .pin{grid-template-columns: minmax(0,40fr) minmax(0,60fr)}
- #work h2{font-size:5.2vw}
- .headline h1{font-size:min(7.7vw,10svh)}.chapter h2{font-size:min(6.2vw,8.5svh)}
- figure{width:50vw}.lead{width:40vw}figure img{height:min(47svh,50vw)}
-}
-@media(max-width:760px){
- :root{--bar:62px}
- .brand{font-size:clamp(17px,5vw,24px)}
- .headline h1{font-size:min(10.3vw,10.2svh);margin:2.2svh 0 2.6svh}
- .headline small,.chapter small{font-size:clamp(9px,2.2vw,12px);letter-spacing:.16em}
- .writer{font-size:min(4.85vw,4.6svh)}
- .chapter h2{font-size:min(8.2vw,8svh)}
- .finale h2{font-size:min(9vw,10svh)}
- #orbit img[data-photo], img[data-photo]{object-position:var(--portrait,center)!important}
- #formats article{display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;inset:max(17svh,121px) 7% max(8svh,64px);gap:14px}
- #formats .art,#formats .desc{width:100%}
- #formats .desc h3{font-size:min(9vw,5.3svh);margin:5px 0 12px}
- #formats .desc a{margin-top:12px;min-height:30px}
- #formats .desc p{max-width:50ch}
- #formats .tabs{top:max(9svh,65px)}
- #work h2{font-size:10vw}#work summary{font-size:clamp(19px,5vw,25px)}
- #dinner,#brief,#faq,#work,#shorts{padding:80px 7vw;gap:26px}
- .rail{top:50%}figure{width:79vw}.lead{width:74vw}figure img{height:min(46svh,89vw)}
- .lead h2{font-size:min(13vw,10svh)}
- #rhythm .pin{display:grid;grid-template-columns:1fr;align-content:center;gap:4svh;padding-block:65px 55px}
- #rhythm h2{font-size:min(10vw,8svh);margin:1.8svh 0}
- #rhythm .choices{margin:0}
- .chart{width:min(86vw,61svh);justify-self:center}
- .times{letter-spacing:.07em;margin-top:8px}
- #faq summary{font-size:22px}
- #shorts .row{margin:0 0 24px}
- #shorts .row h3{margin:0}
- footer{display:grid;grid-template-columns:1fr 1fr;font-size:14px;padding-top:35px}
- footer>*:nth-child(even){text-align:right}
- footer div{grid-column:1/-1;font-size:9.6vw}
-}
-@media(max-width:410px){
- header{gap:4px}header .pill{padding:11px 9px;font-size:11px}
- .tabs,.choices{gap:15px}
- #watch{padding:10px 12px;font-size:11px}
- .cue{letter-spacing:.09em}
-}
-@media(max-width:359px){
- .brand{white-space:normal;width:95px;font-size:17px}
- #formats .desc h3{font-size:27px}
- .cue{left:1%;font-size:7px}
-}
-@media(max-height:700px){
- .desc strong{display:none}.desc p{font-size:14px;line-height:1.34}
- .track{bottom:7%}
-}
-@media(max-height:550px) and (min-width:550px){
- :root{--bar:50px}
- header{min-height:48px;padding-block:2px}
- .brand{font-size:20px}
- header .pill{padding:9px 14px}
- #watch{font-size:11px;padding:9px 13px}
- .headline h1{font-size:min(6.8vw,10svh);margin:9px 0 11px}
- .headline small,.chapter small{font-size:8px}.writer{font-size:min(16px,4.8svh)}
- .finale{padding-bottom:10vh}.finale h2{margin-bottom:5px}
- #formats .tabs{top:46px;gap:20px}
- #formats .tabs button,.choices button{font-size:13px;min-height:36px}
- #formats article{inset:87px 8% 5% 7%;display:grid;grid-template-columns:35% 1fr;grid-template-rows:100%;gap:4vw}
- #formats .desc small{display:none}
- #formats .desc h3{font-size:clamp(22px,7svh,32px);margin:1px 0 7px}
- #formats .desc h3 br{display:none}#formats .desc h3 i:before{content:' '}
- #formats .desc p{font-size:13px;line-height:1.32;max-width:56ch}
- #formats .desc a{font-size:13px;margin-top:8px;min-height:25px}
- .rail{top:53%;gap:4vw}.lead{width:37vw}.lead h2{font-size:10svh}figure{width:48vw}figure img{height:34svh;margin-bottom:8px}figure p{display:block;font-size:12px;line-height:1.3}figcaption{font-size:21px;margin-bottom:6px}
- .track{bottom:5%}
- #rhythm .pin{display:grid;grid-template-columns:42% 52%;gap:6%;padding:48px 7vw 15px;align-content:center}
- #rhythm .chart{width:100%}#rhythm h2{font-size:9svh;margin:7px 0}#rhythm output{font-size:23px}
- #rhythm .choices{gap:12px;margin:0}#moment{font-size:13px}
- #films small{top:18%}.wide span,#dance h2{font-size:10svh}
-}
-@media(max-height:550px) and (max-width:549px){
- #formats article{inset:109px 7% 24px;gap:4px}#formats .desc small,#formats .art{display:none}
- #formats .desc h3{font-size:22px}
- #formats .desc p{font-size:13px}
- #formats article{grid-template-rows:auto}
- .rail{top:52%}figure p{display:block;font-size:12px}figure img{height:25svh}
- .headline h1{font-size:8.6svh}.chart{max-width:47svh}#rhythm .pin{gap:0;padding:52px 7vw 12px}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-#dinner,#faq,#work,#brief{overflow:clip}
-header.dark{background:linear-gradient(#fffaf2 0%,#fffaf2ef 55%,#fffaf200)}
-header.dark.visible{background:var(--iv)}
-.poster b:before{border-left-color:#fffaf0;border-top-color:transparent;border-bottom-color:transparent}
-@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){
- .headline h1{font-size:8.6vw}
- #formats article{inset:20% 7% 15%;align-content:center;grid-template-rows:80%}
- .photo{height:59svh}
-}
-@media(max-height:550px) and (min-width:550px){#formats .tabs{top:49px}.desc a{padding-right:20px}}
-@media(max-height:560px) and (min-width:550px){#formats .art,#formats .desc{width:100%}#formats .desc p{display:block}}
-#player .offline{width:min(80vw,480px);padding:24px 12px;font:18px/1.5 Arial}
-@media(min-width:1001px) and (max-width:1100px){header nav{gap:1.55vw}}
-</style><script src="photos.js"></script></head>
-<body><header class="dark"><a href="#story" class="brand">Марина <i>Бенкляйн</i></a><button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links"><span></span><span></span></button><nav id="links" aria-label="Разделы сайта"><a href="#dinner">Обо мне</a><a href="#formats">Услуги</a><a href="#rhythm">Программа</a><a href="#films">Видео</a><a href="#faq">Вопросы</a></nav><a href="#brief" class="pill">Ваше событие <span class="arrow" aria-hidden="true"></span></a></header>
-<button id="watch" aria-label="Смотреть как фильм"><span class="play"></span><span class="watchText">Смотреть как фильм</span></button>
-<main>
-<section id="story"><div class="pin">
-<div class="veil"></div><div id="orbit" aria-hidden="true"><img data-photo="birthday" src="assets/birthday.webp" alt="" draggable="false"><img data-photo="piano" src="assets/piano.webp" alt="" draggable="false"><img data-photo="dance" src="assets/dance.webp" alt="" draggable="false"><img data-photo="letter" src="assets/letter.webp" alt="" draggable="false"><img data-photo="table" src="assets/table.webp" alt="" draggable="false"><img data-photo="muse" src="assets/muse.webp" alt="" draggable="false"><img data-photo="family" src="assets/family.webp" alt="" draggable="false"><img data-photo="rings" src="assets/rings.webp" alt="" draggable="false"><img data-photo="party2" src="assets/party2.webp" alt="" draggable="false"></div>
-<div class="headline"><small>Ведущая &nbsp; / &nbsp; Москва и МО</small>
-<h1>События<br><i>с характером</i></h1>
-<div class="writer"><span id="typed" aria-hidden="true">День рождения с друзьями</span><b></b></div></div>
-<div class="chapter"><small>Марина Бенкляйн</small><h2>Вы проживаете<br><i>свою историю</i></h2></div>
-<div class="finale"><small>Москва и Московская область</small><h2>Частные события<br><i>и авторские свадьбы</i></h2></div>
-<div class="cue">Листайте вниз ↓</div></div></section>
-<section id="dinner" class="paper"><div class="photo"><img data-photo="letter" src="assets/letter.webp" alt="Приглашение на бумаге ручной работы"></div><div><small>Марина Бенкляйн &nbsp; / &nbsp; Москва и Московская область</small><h2>Начнём<br><i>с вас</i></h2><p>Я Марина Бенкляйн. Веду дни рождения, семейные праздники и свадьбы в Москве и Подмосковье.</p><p>Кто рассмешит всех одной фразой? Какую песню подхватят три поколения за столом? С таких вопросов я начинаю знакомство. Потом из ваших ответов складывается сценарий вечера.</p><a href="#formats">Выбрать формат <span class="arrow"></span></a></div></section>
-<section id="formats" class="paper"><div class="pin"><div class="tabs" aria-label="Услуги"><button>Частные события</button><button>Свадьбы</button></div><article><div class="art"><img data-photo="birthday" src="assets/birthday.webp" alt="Дни рождения, юбилеи и годовщины"></div><div class="desc"><small>01 &nbsp; / &nbsp; 02</small><h3>Частные<br><i>события</i></h3><strong>Дни рождения, юбилеи и годовщины</strong><p>Соберу у близких короткие истории, помогу подготовить сюрприз и дам слово тем, кто захочет поздравить. Оставлю время на разговоры и танцы.</p><a href="#brief">Планировать праздник <span class="arrow"></span></a></div></article><article><div class="art"><img data-photo="dance" src="assets/dance.webp" alt="Церемонии, камерные ужины и банкеты"></div><div class="desc"><small>02 &nbsp; / &nbsp; 02</small><h3>Авторские<br><i>свадьбы</i></h3><strong>Церемонии, камерные ужины и банкеты</strong><p>Напишу текст церемонии по вашей истории. Познакомлю гостей из двух семей и вплету в вечер тосты друзей, первый танец и ваши традиции.</p><a href="#brief">Планировать свадьбу <span class="arrow"></span></a></div></article></div></section><section id="work" class="paper"><div><small>Работа ведущей</small><h2>Как я готовлю<br><i>вечер</i></h2></div><div><details name="plan" open><summary><small>01</small>Знакомство</summary><p>Узнаю, кто будет на празднике, какое настроение вам близко и что точно стоит оставить за рамками программы.</p></details><details name="plan" ><summary><small>02</small>Истории близких</summary><p>С вашего согласия свяжусь с друзьями и семьёй. Подскажу, как превратить общее воспоминание в тост или сюрприз.</p></details><details name="plan" ><summary><small>03</small>Сценарий</summary><p>Предложу начало вечера, переходы между его частями и финал. Вместе решим, где нужна музыка, а где лучше дать гостям поговорить.</p></details><details name="plan" ><summary><small>04</small>Гости и общение</summary><p>Обсудим, кто любит быть в центре внимания, а кому комфортнее наблюдать. Участие в любой части программы остаётся добровольным.</p></details><details name="plan" ><summary><small>05</small>Репетиция</summary><p>Сверю музыкальные акценты с диджеем и порядок выходов с командой. Заранее пройдём моменты, в которых вы хотите чувствовать себя увереннее.</p></details><details name="plan" ><summary><small>06</small>Ведение праздника</summary><p>Встречу гостей, представлю их друг другу и буду следить за настроением зала. Если разговор за столом увлечёт всех, дам ему продолжиться.</p></details></div></section><section id="sequence" class="paper"><div class="pin"><div class="rail">
-<div class="lead"><small>Сценарий дня рождения</small><h2>Один<br>вечер<br><i>в пяти<br>сценах</i></h2></div><figure><img data-photo="table" src="assets/table.webp" alt=""><figcaption>01 &nbsp; До встречи</figcaption><p>У каждого прибора лежит записка. Внутри — воспоминание, которое связывает гостя с именинницей.</p></figure><figure><img data-photo="piano" src="assets/piano.webp" alt=""><figcaption>02 &nbsp; Первые ноты</figcaption><p>За роялем друг семьи. Первые гости узнают мелодию из любимого фильма.</p></figure><figure><img data-photo="family" src="assets/family.webp" alt=""><figcaption>03 &nbsp; За столом</figcaption><p>Близкие читают записки вслух. К одной истории тут же добавляются ещё три.</p></figure><figure><img data-photo="birthday" src="assets/birthday.webp" alt=""><figcaption>04 &nbsp; Желание</figcaption><p>Свет гаснет. Из соседнего зала выносят торт, и весь зал поёт.</p></figure><figure><img data-photo="party2" src="assets/party2.webp" alt=""><figcaption>05 &nbsp; Танцы</figcaption><p>Музыканты уступают место диджею. Первая композиция в его подборке — та самая мелодия с начала вечера.</p></figure></div><div class="track"><div></div></div></div></section>
-<section id="rhythm" class="paper"><div class="pin"><div><small>Пример программы</small><div class="choices"><button>День рождения</button><button>Свадьба</button></div><h2>Ритм<br><i>вечера</i></h2><output>17:00</output><p id="moment">Встреча гостей</p></div><div class="chart"><svg viewBox="0 0 640 360"><path id="curve" pathLength="1" d="M10 300 C80 300 67 95 160 95 S250 258 330 231 S405 57 480 102 S549 245 629 22" fill="none" stroke="#997548" stroke-width="2"/><circle r="8" fill="#a17c46"/></svg><div class="times"><span>17:00</span><span>19:00</span><span>21:00</span><span>23:00</span><span>01:00</span></div></div></div></section>
-<section id="dance"><div class="pin"><div class="frame"><img data-photo="family" src="assets/family.webp" alt="Семейный юбилей"></div><h2>В кругу<br><i>близких</i></h2></div></section>
-<section id="films"><div class="pin"><small>Пример фильма &nbsp; / &nbsp; Celebrate It</small><button class="poster wide" data-video="koNRAhjoBuBQqaktyEE4e3" aria-label="Смотреть фильм Никита и Лиана"><img data-photo="koNRAhjoBuBQqaktyEE4e3" src="assets/koNRAhjoBuBQqaktyEE4e3.webp" alt=""><b>▶</b><span>Никита <i>и</i> Лиана</span></button></div></section>
-<section id="shorts" class="paper"><div class="row"><h3>Вечер <i>в движении</i></h3><a href="https://celebrateitnow.com/" target="_blank" rel="noopener">Примеры Celebrate It <span class="arrow" aria-hidden="true"></span></a></div>
-<div class="shorts">
-<button class="poster" data-video="db4K2jo2mV98tyBb9j4r1E" aria-label="Смотреть ролик 1"><img data-photo="db4K2jo2mV98tyBb9j4r1E" src="assets/db4K2jo2mV98tyBb9j4r1E.webp" alt=""><b>▶</b><span>01</span></button>
-<button class="poster" data-video="8ebhBK7U74RFz3cfJyrwjR" aria-label="Смотреть ролик 2"><img data-photo="8ebhBK7U74RFz3cfJyrwjR" src="assets/8ebhBK7U74RFz3cfJyrwjR.webp" alt=""><b>▶</b><span>02</span></button>
-<button class="poster" data-video="pVPx2pV9mS23AJnEeTQ8W2" aria-label="Смотреть ролик 3"><img data-photo="pVPx2pV9mS23AJnEeTQ8W2" src="assets/pVPx2pV9mS23AJnEeTQ8W2.webp" alt=""><b>▶</b><span>03</span></button>
-</div></section>
-<dialog aria-label="Примеры Celebrate It"><div class="row"><a target="_blank" rel="noopener">Открыть в Kinescope <span class="arrow" aria-hidden="true"></span></a><button aria-label="Закрыть">×</button></div><div id="player"></div></dialog>
-<section id="faq" class="paper"><h2>Перед<br><i>встречей</i></h2><div>
-<details><summary>Что подготовить к знакомству?</summary><p>Достаточно знать повод, примерную дату и число гостей. Если есть любимая песня или особая семейная традиция, расскажите о ней.</p></details>
-<details><summary>Где вы ведёте мероприятия?</summary><p>В Москве и Московской области. На первой встрече обсудим площадку и особенности программы именно для неё.</p></details>
-<details><summary>Можно обойтись без конкурсов?</summary><p>Да. Вечер можно построить вокруг историй гостей, коротких выступлений близких и живой музыки.</p></details>
-<details><summary>От чего зависит стоимость?</summary><p>От даты, места, продолжительности вечера и объёма подготовки. Уточню детали и предложу формат ведения.</p></details></div></section>
-<section id="brief" class="paper"><div><span class="small">✦ &nbsp; Бриф</span><h2 style="margin-top:25px">Что вы<br><i>празднуете?</i></h2><p>Запишите главное о вашем празднике. Скачайте ответы и возьмите их на первую встречу со мной.</p></div>
-<form><label>Формат<select name="Формат"><option>Частное событие</option><option>Авторская свадьба</option></select></label><label>Город и примерная дата<input required name="Город и дата"></label><label>Примерное число гостей<input type="number" min="1" required name="Гостей"></label><label>Каким вы представляете этот день?<textarea rows="2" name="Пожелания"></textarea></label><button>Скачать бриф ↓</button></form></section>
-<footer class="paper" id="foot"><span>Москва и МО</span><a href="#story">В начало ↑</a><a href="#formats">Услуги</a><a href="#films">Видео</a><div>Марина <i>Бенкляйн</i></div></footer>
-</main><script>const all=s=>document.querySelectorAll(s),story=document.querySelector('#story'),stage=story.firstElementChild,reduce=matchMedia('(prefers-reduced-motion: reduce)');
-const one=s=>document.querySelector(s),clamp=x=>Math.max(0,Math.min(1,x));
-const modal=one('dialog');
-all('.poster').forEach(el=>el.onclick=()=>{
- const frame=document.createElement('iframe');frame.title=el.getAttribute('aria-label');frame.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';frame.allowFullscreen=true;
- if(!el.classList.contains('wide'))frame.className='vertical';
- const url='https://kinescope.io/embed/'+el.dataset.video;one('dialog a').href=url;
- if(!navigator.onLine){
-  const note=document.createElement('p');note.className='offline';
-  note.textContent='Для просмотра фильма нужен интернет. После подключения откройте ролик ещё раз.';
-  one('#player').replaceChildren(note);modal.showModal();return
- }
- frame.src=url+'?autoplay=1';one('#player').replaceChildren(frame);modal.showModal()
-});
-one('dialog button').onclick=()=>modal.close();modal.onclose=()=>one('#player').replaceChildren();
-modal.onclick=e=>{if(e.target===modal)modal.close()};document.querySelector('form').onsubmit=e=>{e.preventDefault();const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['Марина Бенкляйн — Бриф\n',...Array.from(new FormData(e.target),([k,v])=>k+': '+v+'\n')],{type:'text/plain;charset=utf-8'}));link.download='Marina-event.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)}
-const E=(p,a=0,b=1)=>{let x=clamp((p-a)/(b-a));return x*x*(3-2*x)}
-let heroT=0,px=0,py=0,tx=0,ty=0,spin=0,drag=null,virtualTime=null
-const words=['День рождения с друзьями','Семейный юбилей','Авторская свадьба','Ужин при свечах','Годовщина за городом']
-const epoch=performance.now(),clock=()=>virtualTime??(performance.now()-epoch)/1000
-document.querySelectorAll('img[data-photo]').forEach(img=>{
- const item=window.portfolio?.[img.dataset.photo]
- if(!item)return
- if(item.file)img.src='assets/'+item.file
- if(item.alt&&img.alt)img.alt=item.alt
- img.style.setProperty('--focus',item.focus||'50% 50%')
- img.style.setProperty('--portrait',item.mobile||item.focus||'50% 50%')
-})
-const orbit=one('#orbit'), photos=[...orbit.children]
-for(let i=0;i<18;i++)orbit.append(photos[(i*4+2)%9].cloneNode())
-const cards=[...orbit.children]
-function typeLine(time){
- let phrase=words[0],n=phrase.length
- if(!reduce.matches){
- let cycle=words.reduce((v,s)=>v+s.length*.132+1.86,0),t=(time+.36)%cycle
- for(const line of words){
- let length=line.length*.132+1.86
- if(t<length){phrase=line;n=Math.min(line.length,Math.floor(t/.089),Math.max(0,Math.ceil((length-.26-t)/.043)));break}
- t-=length
- }
- }
- let out=phrase.slice(0,n);if(one('#typed').textContent!==out)one('#typed').textContent=out
- one('.writer b').style.opacity=reduce.matches?0:(time%1<.62||n<phrase.length?1:0)
-}
-function paintOrbit(time){
- const t=heroT,w=stage.clientWidth,h=stage.clientHeight,m=w<=760,slow=reduce.matches&&!playing
- if(slow)time=0
- typeLine(time)
- one('.veil').style.transform='scale('+(1.05+t*.12)+') translate('+px*1.6+'%,'+py*1.4+'%)'
- const grid=E(t,.11,.5),zoom=E(t,.59,.94),alpha=1-E(t,.05,.27),mix=(a,b,u)=>a+(b-a)*u
- px+=(tx-px)*.07;py+=(ty-py)*.07
- const points=[[-.36,-.21],[-.17,-.41],[.18,-.38],[.38,-.16],[.33,.24],[.055,.43],[-.23,.38],[-.42,.16],[.46,-.44]]
- for(let i=0;i<cards.length;i++){
- let el=cards[i],j=i%9,z=Math.floor(i/9)
- const phase=j*2*Math.PI/9+z*.31+time*(.095+z*.034)+spin+t*2.35
- const depth=(Math.sin(j*2.16+time*.42+z*2.7)+1)/2
- const radius=(z===0?1:z===1?(m?.98:.89):1.33)+.052*depth
- const size=(z===0?1:z===1?.39:.65)*(.67+.42*depth)
- let x=w*(m?.50:.405)*Math.cos(phase)*radius+px*size*(m?11:22)
- let y=h*(m?.36:.415)*Math.sin(phase)*radius+py*size*20
- let width=(m?Math.min(.24*w,h*.138):Math.min(.118*w,.208*h))*size
- let height=width*(j%3===1?.83:1.31)
- let rot=(Math.sin(phase*2+.6)*26+Math.cos(phase)*9)*(1-grid)
- if(z===0){
- const [gx,gy]=points[j],gw=m?Math.min(w*.245,h*.22):Math.min(w*.17,h*.26)
- x=mix(x,gx*w,grid);y=mix(y,gy*h,grid)
- width=mix(width,gw,grid);height=mix(height,gw*1.27,grid)
- if(j===4){x*=1-zoom;y*=1-zoom;width=mix(width,w,zoom);height=mix(height,h,zoom);el.style.zIndex=zoom>0?'4':'2'}
- else{x*=1+zoom*1.6;y*=1+zoom*1.6;el.style.zIndex=2}
- el.style.opacity=j===4?1:1-E(t,.6,.81)
- }else{el.style.opacity=(z===1?.36:.67)*(1-grid);x*=1+grid;y*=1+grid}
- el.style.width=width+'px';el.style.height=height+'px'
- el.style.transform='translate3d(-50%,-50%,0) translate3d('+x+'px,'+y+'px,0) perspective(850px) rotateY('+(Math.sin(phase)*28*(1-grid))+'deg) rotate('+rot+'deg)'
- }
- one('.headline').style.opacity=alpha;one('.headline').style.transform='scale('+(1-.52*(1-alpha))+')'
- one('.chapter').style.opacity=E(t,.31,.48)*(1-E(t,.56,.68))
- one('.finale').style.opacity=E(t,.8,.99)
- one('.cue').style.opacity=alpha
-}
-stage.addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5;if(drag!==null){spin+=(e.clientX-drag)*.009;drag=e.clientX}})
-stage.onpointerdown=e=>{if(e.isPrimary){drag=e.clientX;stage.setPointerCapture(e.pointerId)}}
-stage.onlostpointercapture=()=>drag=null
-stage.onpointerleave=()=>{tx=ty=0}
-function floatLoop(){if(virtualTime===null&&!playing&&!reduce.matches&&scrollY<story.offsetHeight&&heroT<.53)paintOrbit(clock());requestAnimationFrame(floatLoop)}
-requestAnimationFrame(floatLoop)
-const sections=['story','dinner','formats','work','sequence','rhythm','dance','films','shorts','faq','brief','foot']
-const programs=[['Гости собираются у рояля','Семейный ужин и первые истории','Видеопоздравление от друзей','Именинный торт и свечи','Последний танец'],['Сбор гостей в саду','Церемония на закате','Первый танец','Свадебный торт','Финальная песня']]
-let program=0
-all('.choices button').forEach((btn,i)=>btn.onclick=()=>{program=i;draw()})
-all('.tabs button').forEach((btn,i)=>btn.onclick=()=>{const f=one('#formats');scrollTo(0,f.offsetTop+i*(f.offsetHeight-stage.clientHeight));draw()})
-const curve=one('#curve'),lengthC=curve.getTotalLength(),watch=one('#watch')
-let playing=false, elapsed=0,previous=0,stops=[],duration=0,manual=false
-function prepare(){
- const h=stage.clientHeight
- let y=k=>one('#'+k).offsetTop
- let inPin=(k,t)=>y(k)+(one('#'+k).offsetHeight-h)*t
- stops=[[0,0],[8,0],[9,inPin('story',.29)],[10,inPin('story',.5)],[12,inPin('story',1)],[14.0,y('dinner')],[16,y('formats')],[21,inPin('formats',1)],[23,y('work')],[26,y('sequence')],[33,inPin('sequence',1)],[35,y('rhythm')],[39,inPin('rhythm',1)],[41,y('dance')],[43,inPin('dance',1)],[45,y('films')],[48,inPin('films',1)],[50,y('shorts')],[52,y('faq')],[54,y('brief')],[57,document.documentElement.scrollHeight-innerHeight]]
- duration=stops.at(-1)[0]
-}
-function position(t){
- let i=stops.findIndex(v=>v[0]>=t)
- if(i===0)return 0;if(i<0)return stops.at(-1)[1]
- let [a,y]=stops[i-1],[b,z]=stops[i],p=(t-a)/(b-a)
- return y+(z-y)*(.35*p+.65*E(p))
-}
-function move(el,x,y,s=1,angle=0){el.style.transform='translate3d('+x+'%,'+y+'%,0) rotate('+angle+'deg) scale('+s+')'}
-let layoutWidth=innerWidth,anchor=null
-function draw(){
- const h=stage.clientHeight,m=innerWidth<=760,still=reduce.matches&&!playing
- let light=false
- for(let k of sections){
- const section=one('#'+k),r=section.getBoundingClientRect()
- if(r.top<=35&&r.bottom>35){
-   light=section.classList.contains('paper')
-   if(innerWidth===layoutWidth){
-    const pinned=section.firstElementChild?.classList.contains('pin')
-    const span=pinned?Math.max(1,r.height-h):r.height
-    anchor={section,pinned,ratio:clamp(-r.top/span),tail:Math.max(0,-r.top-span)/h}
-   }
- }
- if(r.top>h||r.bottom<0)continue
- let t=clamp(-r.top/Math.max(1,r.height-h)),vis=clamp((h-r.top)/(h+r.height))
- if(k==='work'&&!still)all('#work details').forEach((el,i)=>{const a=E(vis,.015*i,.22+.025*i);move(el,0,45*(1-a));el.style.opacity=.15+.85*a});if(k==='story'){light=t<.84;heroT=t;paintOrbit(clock())}
- if(k==='dinner'){
- move(one('.photo img'),0,still?-12:-24*vis)
- move(one('#dinner>div+div'),0,still?0:45*(1-E(vis,.02,.5)))
- }
- if(k==='sequence'){
- const rail=one('.rail');rail.style.translate=-(rail.scrollWidth-stage.clientWidth)*t+'px 0'
- one('.track div').style.scale=(.05+.95*t)+' 1'
- all('figure').forEach(el=>{let u=clamp((innerWidth-el.getBoundingClientRect().left)/innerWidth);move(el,0,still?0:(1-E(u,0,.62))*27,still?1:.86+.14*E(u,0,.55))})
- }
- if(k==='rhythm'){
- let u=still?1:.024+.976*t,p=curve.getPointAtLength(lengthC*u),i=Math.min(4,Math.floor(t*5))
- curve.style.strokeDasharray=u+' 1';one('circle').setAttribute('cx',p.x);one('circle').setAttribute('cy',p.y)
- one('output').value=one('.times').children[i].textContent;one('#moment').textContent=programs[program][i];all('.choices button').forEach((btn,j)=>btn.setAttribute('aria-pressed',j===program))
- }
- if(k==='dance'){
- let u=still?1:E(t,0,.87)
- one('.frame').style.clipPath='inset('+27*(1-u)+'% '+32*(1-u)+'% round '+18*(1-u)+'px)'
- move(one('.frame img'),0,0,1.35-.35*u);move(one('#dance h2'),0,-46+53*u,1-.16*u)
- }
- if(k==='formats'){all('.tabs button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===Math.round(t)))
- all('article').forEach((el,i)=>{
- const delta=t*1.6-.3-i,leave=E(delta,.31,.69),enter=E(-delta,.31,.69),alpha=Number(i===Math.round(t))
- el.inert=i!==Math.round(t);el.style.pointerEvents=el.inert?'none':'auto'
- el.style.opacity=still?Number(!el.inert):1
- oneFrom(el,'.desc').style.opacity=alpha
- if(still){oneFrom(el,'.desc').style.transform='none';oneFrom(el,'.art').style.clipPath='none'}else{move(oneFrom(el,'.desc'),0,(enter-leave)*14);oneFrom(el,'.art').style.clipPath='inset('+leave*100+'% 0 '+enter*100+'% 0)';move(oneFrom(el,'img'),0,0,1+.11*Math.abs(delta))}
- })
- }
- if(k==='films'){
- const u=still?1:E(t,0,.91);one('.wide').style.clipPath='inset('+22*(1-u)+'% '+24*(1-u)+'%)';move(one('.wide img'),0,0,1.2-.2*u);one('.wide span').style.opacity=E(u,.3,.85)
- }
- if(k==='shorts'&&!still)all('.shorts button').forEach((el,i)=>{const u=E(vis,.08+i*.045,.4+i*.045);move(el,0,60*(1-u),.8+.2*u);el.style.opacity=u})
- if(k==='faq'&&!still)all('#faq details').forEach((el,i)=>move(el,0,68*(1-E(vis,0,.3+i*.06))))
- if(k==='brief'&&!still)move(one('#brief>div'),0,55*(1-E(vis,0,.4)))
- }
- one('header').classList.toggle('dark',light);watch.classList.toggle('tiny',scrollY>45);watch.classList.toggle('playing',playing)
- move(one('footer div'),0,still?0:70*(1-E(1-one('footer').getBoundingClientRect().top/h,0,.45)))
-}
-function oneFrom(el,s){return el.querySelector(s)}
-function stop(){
- playing=false;watch.classList.remove('playing');watch.lastElementChild.textContent='Смотреть как фильм';watch.setAttribute('aria-label','Смотреть как фильм')
-}
-function tick(time){
- if(!playing)return
- elapsed+=Math.min(.1,(time-previous)/1000);previous=time
- scrollTo(0,position(elapsed));draw()
- if(elapsed>=duration){stop();return}
- requestAnimationFrame(tick)
-}
-watch.onclick=()=>{
- if(playing){stop();return}
- prepare()
- if(scrollY>=stops.at(-1)[1]-4||scrollY<2)elapsed=0
- else{let a=0,b=duration;for(let i=0;i<20;i++){let mid=(a+b)/2;if(position(mid)<scrollY)a=mid;else b=mid}elapsed=b}
- playing=true;previous=performance.now();watch.classList.add('playing');watch.lastElementChild.textContent='Пауза';watch.setAttribute('aria-label','Пауза');requestAnimationFrame(tick)
-}
-for(let event of ['wheel','touchstart','keydown','pointerdown'])addEventListener(event,e=>{if(playing&&(event==='wheel'||!watch.contains(e.target)))stop()},{passive:true})
-all('article a').forEach((a,i)=>a.onclick=()=>one('select').selectedIndex=i)
-all('details').forEach(d=>d.addEventListener('toggle',prepare))
-addEventListener('scroll',()=>{if(!playing)draw()},{passive:true})
-function resize(){
- const rotated=innerWidth!==layoutWidth
- layoutWidth=innerWidth
- prepare()
- if(rotated&&anchor&&!playing){
-   const {section,pinned,ratio,tail}=anchor
-   const span=section.offsetHeight-(pinned?stage.clientHeight:0)
-   scrollTo(0,section.offsetTop+span*ratio+tail*stage.clientHeight)
- }
- draw()
-}
-addEventListener('resize',resize);document.fonts.ready.then(resize);resize();reduce.addEventListener('change',resize)
-</script><script>const menuButton=one('#menu'),topbar=one('header')
-function toggleMenu(show){
- topbar.classList.toggle('visible',show)
- menuButton.setAttribute('aria-expanded',String(show))
- menuButton.setAttribute('aria-label',show?'Закрыть меню':'Меню')
-}
-menuButton.onclick=()=>toggleMenu(!topbar.classList.contains('visible'))
-document.addEventListener('click',e=>{if(!menuButton.contains(e.target))toggleMenu(false)})
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&topbar.classList.contains('visible')){toggleMenu(false);menuButton.focus()}})
-topbar.addEventListener('focusout',e=>{if(e.relatedTarget&&!topbar.contains(e.relatedTarget))toggleMenu(false)})
-matchMedia('(max-width:1000px)').addEventListener('change',()=>toggleMenu(false))
-</script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Марина Бенкляйн — Частные события и свадьбы</title>
+  <meta name="description" content="Режиссура и ведение свадеб, частных праздников, семейных юбилеев и корпоративов в Москве и Подмосковье.">
+  <meta property="og:title" content="Марина Бенкляйн — Частные события и свадьбы">
+  <meta property="og:description" content="Вечера, которые помнят по голосам. Москва и МО.">
+  <meta property="og:image" content="assets/table.webp">
+  <meta name="theme-color" content="#0b0908">
+  <link rel="preload" as="image" href="assets/table.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Tenor+Sans&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Double Curtain Page Transition -->
+  <div id="veil" class="transition-veil" aria-hidden="true">
+    <div class="veil-layer veil-gold"></div>
+    <div class="veil-layer veil-onyx"></div>
+    <span id="veil-title" class="veil-title"></span>
+  </div>
+
+  <!-- Scroll Progress Button -->
+  <button id="scroll-top" class="scroll-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="23"/></svg>
+    <span>↑</span>
+  </button>
+
+  <!-- Floating Glass Header -->
+  <header id="header" class="header">
+    <a href="#/" data-nav="home" class="brand" aria-label="На главную">
+      <span class="brand__mark">M</span>
+      <span>Марина Бенкляйн</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Меню">
+      <a href="#/" data-nav="home">Главная</a>
+      <a href="#/formats" data-nav="formats">Форматы</a>
+      <a href="#/portfolio" data-nav="portfolio">Портфолио</a>
+      <a href="#/about" data-nav="about">Философия</a>
+      <a href="#/video" data-nav="video">Видео</a>
+    </nav>
+
+    <div class="header__right">
+      <a href="#/brief" data-nav="brief" class="header__cta">Обсудить событие ↗</a>
+      <button id="burger" class="burger" type="button" aria-expanded="false" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div id="drawer" class="drawer">
+    <nav>
+      <a href="#/" data-nav="home"><span>01</span>Главная</a>
+      <a href="#/formats" data-nav="formats"><span>02</span>Форматы</a>
+      <a href="#/portfolio" data-nav="portfolio"><span>03</span>Портфолио</a>
+      <a href="#/about" data-nav="about"><span>04</span>Философия</a>
+      <a href="#/video" data-nav="video"><span>05</span>Видео</a>
+      <a href="#/brief" data-nav="brief"><span>06</span>Заявка</a>
+    </nav>
+    <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(246,241,234,0.58);">
+      Москва и Московская область · Частные события и свадьбы
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= PAGE 1: HOME ================= -->
+    <div class="view is-active" data-view="home">
+      <div class="orb-scene"><section class="hero" id="hero">
+        <div id="hero-slides" class="hero__slides"></div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <canvas id="globe" aria-label="Вращайте шар и выбирайте фотографии, чтобы открыть истории"></canvas><div class="hero__frame" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <div>
+            <span id="hero-eyebrow" class="label"></span>
+            <h1 id="hero-title" class="h-hero" style="margin-top:20px;"></h1>
+            <p id="hero-desc" class="hero__desc"></p>
+            <div class="hero__actions">
+              <a href="#/brief" data-nav="brief" class="btn btn-gold">Обсудить вечер ↗</a>
+              <a href="#/formats" data-nav="formats" class="btn btn-outline-light">Смотреть форматы</a>
+            </div>
+          </div>
+
+          <div class="hero__side">
+            <button id="hero-preview" type="button" class="hero__preview" data-cursor="Идея">
+              <img id="preview-img" src="assets/table.webp" alt="">
+              <div>
+                <small id="preview-tag">Атмосфера ужина</small>
+                <strong id="preview-next">Следующий кадр →</strong>
+              </div>
+            </button>
+            <div id="hero-dots" class="hero__dots" aria-label="Переключение кадров"></div>
+          </div>
+        </div>
+      </section></div>
+
+      <!-- Infinite Luxury Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Свадьбы <i></i> Частные ужины <i></i> Семейные юбилеи <i></i> Корпоративы <i></i> Шоу-программы <i></i> Москва и МО <i></i></span>
+          <span>Свадьбы <i></i> Частные ужины <i></i> Семейные юбилеи <i></i> Корпоративы <i></i> Шоу-программы <i></i> Москва и МО <i></i></span>
+        </div>
+      </div>
+
+      <!-- Editorial Statement -->
+      <section class="section on-light">
+        <div class="container">
+          <div class="statement reveal">
+            <div><span class="label">Подход</span></div>
+            <div>
+              <h2 class="statement__quote">
+                В центре вечера — <em>ваши люди</em>. Кто рассмешит зал одной фразой? Какую песню подхватят три поколения за одним столом?
+              </h2>
+              <div class="statement__foot">
+                <p class="lead" style="color:var(--ink-soft);">
+                  На первой встрече расспрашиваю о тех, кого вы приглашаете. Из этих разговоров рождаются и сценарий, и сюрпризы, о которых вы узнаете вместе с гостями.
+                </p>
+                <a href="#/about" data-nav="about" class="u-link">Философия работы ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento Formats Lookbook -->
+      <section class="section on-travertine">
+        <div class="container">
+          <div class="reveal" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px;">
+            <div>
+              <span class="label">Форматы событий</span>
+              <h2 class="h-xl" style="margin-top:16px;">Какой у вас <em>повод?</em></h2>
+            </div>
+            <a href="#/formats" data-nav="formats" class="u-link">Открыть все детали ↗</a>
+          </div>
+          <div id="bento-formats" class="bento"></div>
+        </div>
+      </section>
+
+      <!-- Horizontal Filmstrip -->
+      <section class="section on-smoke">
+        <div class="container filmstrip-head reveal">
+          <div>
+            <span class="label">Галерея атмосферы</span>
+            <h2 class="h-xl" style="margin-top:16px;">Мгновения <em>вечера</em></h2>
+          </div>
+          <a href="#/portfolio" data-nav="portfolio" class="u-link" style="color:var(--gold-bright);">Истории и идеи ↗</a>
+        </div>
+        <div id="filmstrip" class="filmstrip"></div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="section on-light">
+        <div class="container">
+          <div class="reveal">
+            <span class="label">Как мы работаем</span>
+            <h2 class="h-xl" style="margin-top:16px;">От первой идеи<br><em>до финала</em></h2>
+          </div>
+          <div id="process-grid" class="process-grid"></div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="cta-banner on-dark">
+        <div class="cta-banner__bg" aria-hidden="true"></div>
+        <div class="container cta-banner__inner reveal">
+          <span class="label">Бриф для знакомства</span>
+          <h2 class="h-xl" style="margin-top:18px;">Расскажите<br><em>о вашем дне</em></h2>
+          <p class="lead">Соберите короткую заметку о празднике за минуту — сохраните её на устройство или скопируйте в сообщение.</p>
+          <a href="#/brief" data-nav="brief" class="btn btn-gold">Заполнить бриф ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 2: FORMATS ================= -->
+    <div class="view on-light" data-view="formats">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Форматы событий</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Какой у вас<br><em>повод?</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Выберите формат, чтобы посмотреть ключевые акценты, фотографии и сразу перейти к заполнению брифа.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container formats-layout">
+          <figure id="formats-media" class="formats-media" style="margin:0;"></figure>
+          <div id="formats-acc"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 3: PORTFOLIO / STORIES ================= -->
+    <div class="view on-dark" data-view="portfolio">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Авторские идеи</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Истории, которые<br><em>остаются</em></h1>
+            <p class="lead" style="color:var(--light-soft);">Пять сценариев и приёмов из практики. Нажмите на любую карточку, чтобы открыть её в полноэкранном альбоме.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div id="stories-list" class="stories-list"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 4: ABOUT & FAQ ================= -->
+    <div class="view on-light" data-view="about">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Марина Бенкляйн · Москва и МО</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">В центре<br><em>ваши люди</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Праздники, в которых неловкие конкурсы заменены настоящими историями, живой музыкой и тёплым юмором.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container about-grid">
+          <div class="about-photos reveal">
+            <img class="about-photos__big" src="assets/piano.webp" alt="Музыкант за роялем">
+            <img class="about-photos__small" src="assets/letter.webp" alt="Приглашение с сургучной печатью">
+          </div>
+          <div class="reveal d1">
+            <span class="label">Философия</span>
+            <h2 class="h-md" style="margin:18px 0 22px;">Режиссура живого вечера без шаблонов</h2>
+            <p class="lead" style="color:var(--ink-soft);margin-bottom:20px;">Кто рассмешит весь зал одной фразой? Какую песню подхватят три поколения за одним столом?</p>
+            <p style="color:var(--ink-soft);max-width:46ch;margin:0 0 32px;">Я организую и веду праздники. На первой встрече расспрашиваю о людях, которых вы приглашаете. Из этих разговоров рождаются и сценарий, и сюрпризы, о которых вы узнаете вместе с гостями.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;">
+              <a href="#/brief" data-nav="brief" class="btn btn-dark">Обсудить событие ↗</a>
+              <a href="#/video" data-nav="video" class="btn btn-outline-dark">Смотреть видео</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section on-travertine">
+        <div class="container faq-grid">
+          <div>
+            <span class="label">Вопросы</span>
+            <h2 class="h-xl" style="margin-top:16px;">Перед<br><em>встречей</em></h2>
+          </div>
+          <div id="faq-items" class="faq-items"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 5: VIDEO ================= -->
+    <div class="view on-dark" data-view="video">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Видеореференсы · Celebrate It</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Праздник<br><em>в кадре</em></h1>
+            <p class="lead" style="color:var(--light-soft);">Свет, эмоции и финальные танцы. Источник видео: <a href="https://celebrateitnow.com/" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid;">Celebrate It ↗</a></p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div id="video-grid" class="video-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= PAGE 6: BRIEF ================= -->
+    <div class="view on-light" data-view="brief">
+      <section class="masthead">
+        <div class="container">
+          <span class="label">Бриф для знакомства</span>
+          <div class="masthead__grid">
+            <h1 class="h-xl">Расскажите<br><em>о вашем дне</em></h1>
+            <p class="lead" style="color:var(--ink-soft);">Выберите формат и опишите атмосферу — карточка справа обновляется мгновенно. Всё сохраняется локально в браузере.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container brief-grid">
+          <form id="brief-form" class="brief-form">
+            <div>
+              <span class="field-label">Какой у вас повод?</span>
+              <div id="occasion-pills" class="pills"></div>
+            </div>
+            <div>
+              <span class="field-label">Чем помочь?</span>
+              <div id="service-pills" class="pills"></div>
+            </div>
+            <div class="row-2">
+              <div>
+                <label class="field-label" for="b-date">Дата и город</label>
+                <input id="b-date" required placeholder="14 июня · Москва">
+              </div>
+              <div>
+                <label class="field-label" for="b-guests">Сколько гостей?</label>
+                <input id="b-guests" required min="1" type="number" placeholder="60">
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="b-wishes">Что особенно важно?</label>
+              <textarea id="b-wishes" rows="3" placeholder="Атмосфера, любимые традиции, музыка…"></textarea>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+              <button type="submit" class="btn btn-dark">Скачать бриф ↓</button>
+              <button id="b-copy" type="button" class="btn btn-outline-dark">Скопировать текст</button>
+              <button id="b-reset" type="button" class="u-link" style="margin-left:auto;">Очистить</button>
+            </div>
+          </form>
+
+          <aside class="invite-card">
+            <div class="invite-card__seal">M</div>
+            <span class="label">Приглашение к разговору</span>
+            <dl>
+              <div><dt>Повод</dt><dd id="c-occasion">—</dd></div>
+              <div><dt>Формат помощи</dt><dd id="c-service">—</dd></div>
+              <div><dt>Дата и город</dt><dd id="c-date">Пока не указано</dd></div>
+              <div><dt>Гостей</dt><dd id="c-guests">Пока не указано</dd></div>
+            </dl>
+            <div id="c-ideas-box" style="margin-top:20px;padding-top:16px;border-top:1px solid var(--hair-dark);" hidden>
+              <span class="field-label" style="margin-bottom:6px;">Выбранные идеи</span>
+              <div id="c-ideas" class="chips"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#/" data-nav="home" class="brand">
+          <span class="brand__mark">M</span>
+          <span>Марина Бенкляйн</span>
+        </a>
+        <nav class="footer__nav">
+          <a href="#/formats" data-nav="formats">Форматы</a>
+          <a href="#/portfolio" data-nav="portfolio">Портфолио</a>
+          <a href="#/about" data-nav="about">Философия</a>
+          <a href="#/video" data-nav="video">Видео</a>
+          <a href="#/brief" data-nav="brief">Заявка</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span>Москва и Московская область · Частные события и свадьбы</span>
+        <a href="#/" data-nav="home">В начало ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Story Modal -->
+  <dialog id="story-modal">
+    <img id="sm-img" alt="">
+    <button id="sm-close" class="modal-x" type="button" aria-label="Закрыть">×</button>
+    <div class="modal-body">
+      <span id="sm-cat" class="label"></span>
+      <h2 id="sm-title"></h2>
+      <p id="sm-text"></p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <button id="sm-prev" class="btn btn-outline-light" type="button">← Назад</button>
+        <button id="sm-next" class="btn btn-outline-light" type="button">Далее →</button>
+        <button id="sm-take" class="btn btn-gold" type="button">Добавить в бриф ↗</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Video Modal -->
+  <dialog id="video-modal">
+    <div class="video-modal__bar">
+      <a id="vm-link" target="_blank" rel="noopener">Открыть в Kinescope ↗</a>
+      <button id="vm-close" class="btn btn-outline-light" type="button" style="padding:8px 16px;">Закрыть ×</button>
+    </div>
+    <div id="video-frame"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
