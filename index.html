@@ -257,6 +257,16 @@ header a.brand{display:flex;width:clamp(98px,10vw,138px);align-items:center;min-
 #foot address a:first-child{font:normal clamp(21px,2.4vw,36px)/1.45 P,serif}
 @media(max-width:600px){#foot address{flex-direction:column;align-items:flex-start}#foot div{margin-top:42px}}
 @media(max-width:360px){header a.brand{width:82px}}
+/* Fade the moving photographs before they reach the fixed navigation. */
+header:not(.visible){background:transparent}
+header:not(.visible)::before{
+ content:"";position:absolute;inset:0 0 -28px;z-index:-1;pointer-events:none;
+ background:linear-gradient(to bottom,#171310 0%,#171310f7 calc(100% - 38px),transparent)
+}
+header.dark:not(.visible)::before{
+ background:linear-gradient(to bottom,#fffaf2 0%,#fffaf2 calc(100% - 35px),transparent)
+}
+@media(max-height:500px){header:not(.visible)::before{bottom:-31px}}
 </style><script src="photos.js"></script></head>
 <body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="brulee" viewBox="0 0 202 78">
       <g fill="currentColor" fill-rule="evenodd">
@@ -359,6 +369,8 @@ function paintOrbit(time){
  const size=(z===0?1:z===1?.39:.65)*(.67+.42*depth)
  let x=w*(m?.50:.405)*Math.cos(phase)*radius+px*size*(m?11:22)
  let y=h*(m?.36:.415)*Math.sin(phase)*radius+py*size*20
+ // Ease the upper arc below the wordmark, keeping the centre of the ring clear.
+ if(y<0)y+=Math.min(h*.065,m?42:52)*Math.min(1,-y/(h*.35))*(1-grid)
  let width=(m?Math.min(.24*w,h*.138):Math.min(.118*w,.208*h))*size
  let height=width*(j%3===1?.83:1.31)
  let rot=(Math.sin(phase*2+.6)*26+Math.cos(phase)*9)*(1-grid)
