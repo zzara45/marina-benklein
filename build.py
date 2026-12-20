@@ -23,4 +23,4 @@ page = page.replace("img.src='assets/'+item.file", "img.src=item.file")
 page = page.replace('<script src="photos.js"></script>', '<script>'+photos+'</script>')
 for license_file in ['OFL.txt', 'Prata-license.txt']:
     page += '\n<!--' + (root / license_file).read_text(encoding='utf8') + '-->'
-(root.parent / 'Marina.html').write_text(page, encoding='utf8')
+(root.parent / 'Brulee-Orbit.html').write_text(page, encoding='utf8')
