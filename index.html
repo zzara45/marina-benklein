@@ -45,6 +45,7 @@ footer div{font-size:21vw}#dance h2{text-align:left;padding-left:9vw}.frame img{
 @media(max-width:760px){.writer{font-size:4.5vw}.headline small{font-size:9px}.headline h1{font-size:8vw}.headline{background:radial-gradient(ellipse 42% 18% at center,#1f1915 58%,transparent 100%)}}
 body{--ink:#493327;--iv:#fcf8f0;background:#f9f2e7}
 #story{color:var(--ink);background:#faf4ea}
+#silk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:blur(2px);mask-image:radial-gradient(ellipse at center,transparent 19%,#0005 39%,#000 73%)}
 .veil,.veil:after{position:absolute;inset:0;pointer-events:none}
 .veil{background:url(assets/hall.webp) center/cover;filter:blur(3px) saturate(.62);opacity:.19}
 .veil:after{content:'';background:radial-gradient(ellipse at center,#fff9f0 1%,transparent 65%)}
@@ -281,7 +282,7 @@ header.dark:not(.visible)::before{
 <button id="watch" aria-label="Смотреть как фильм"><span class="play"></span><span class="watchText">Смотреть как фильм</span></button>
 <main>
 <section id="story"><div class="pin">
-<div class="veil"></div><div id="orbit" aria-hidden="true"><img data-photo="birthday" src="assets/birthday.webp" alt="" draggable="false"><img data-photo="piano" src="assets/piano.webp" alt="" draggable="false"><img data-photo="dance" src="assets/dance.webp" alt="" draggable="false"><img data-photo="letter" src="assets/letter.webp" alt="" draggable="false"><img data-photo="table" src="assets/table.webp" alt="" draggable="false"><img data-photo="muse" src="assets/muse.webp" alt="" draggable="false"><img data-photo="family" src="assets/family.webp" alt="" draggable="false"><img data-photo="rings" src="assets/rings.webp" alt="" draggable="false"><img data-photo="party2" src="assets/party2.webp" alt="" draggable="false"></div>
+<div class="veil"></div><canvas id="silk" aria-hidden="true"></canvas><div id="orbit" aria-hidden="true"><img data-photo="birthday" src="assets/birthday.webp" alt="" draggable="false"><img data-photo="piano" src="assets/piano.webp" alt="" draggable="false"><img data-photo="dance" src="assets/dance.webp" alt="" draggable="false"><img data-photo="letter" src="assets/letter.webp" alt="" draggable="false"><img data-photo="table" src="assets/table.webp" alt="" draggable="false"><img data-photo="muse" src="assets/muse.webp" alt="" draggable="false"><img data-photo="family" src="assets/family.webp" alt="" draggable="false"><img data-photo="rings" src="assets/rings.webp" alt="" draggable="false"><img data-photo="party2" src="assets/party2.webp" alt="" draggable="false"></div>
 <div class="headline"><small>Брюле́ &nbsp; / &nbsp; Москва и МО</small>
 <h1>События<br><i>с характером</i></h1>
 <div class="writer"><span id="typed" aria-hidden="true">День рождения с друзьями</span><b></b></div></div>
@@ -353,9 +354,57 @@ function typeLine(time){
  let out=phrase.slice(0,n);if(one('#typed').textContent!==out)one('#typed').textContent=out
  one('.writer b').style.opacity=reduce.matches?0:(time%1<.62||n<phrase.length?1:0)
 }
+// Translucent folds, drawn beneath the photo ring on its existing clock.
+const silk = one('#silk')
+const fabric = silk.getContext('2d')
+let lastSilk = -1
+function paintSilk(time,w,h,progress){
+ if(!fabric || !w || !h)return
+ silk.style.opacity=1-E(progress,.48,.8)
+ if(progress>=.8)return
+ const factor=Math.min(1,1050/Math.max(w,h))
+ const W=Math.round(w*factor), H=Math.round(h*factor)
+ if(silk.width!==W||silk.height!==H){
+   silk.width=W;silk.height=H
+ }else if(Math.abs(time-lastSilk)<1/25)return
+ lastSilk=time
+ fabric.clearRect(0,0,W,H)
+ const small=Math.min(W,H)
+ for(let side=0;side<2;side++){
+   fabric.save()
+   if(side){fabric.translate(W,H);fabric.rotate(Math.PI)}
+   const t=time*.36+side*2.7
+   // A changing tangent along each fold lets the fabric gather and unfurl.
+   for(let j=0;j<4;j++){
+     const phase=t+j*.46
+     const x0=W*(-.15+j*.057+.034*Math.sin(phase))
+     const x1=W*(.20+j*.049+.074*Math.sin(phase+.9))
+     const x2=W*(.19+j*.083+.084*Math.sin(phase+2.3))
+     const x3=W*(.75+j*.11+.042*Math.cos(phase))
+     const y1=H*(.51+.12*Math.cos(phase))
+     const y2=H*(.15+.09*j+.16*Math.sin(phase))
+     const width=small*(.075+.013*j)
+     const count=Math.ceil(width/2)
+     fabric.lineCap='round'
+     fabric.lineWidth=3.4
+     for(let k=-count;k<=count;k++){
+       const q=k/count, offset=q*width
+       const light=q<0
+       const strength=light?.19*(1+q)**2:.052*(1-q)**3
+       fabric.strokeStyle=light?'rgba(255,255,255,'+strength+')':'rgba(148,115,91,'+strength+')'
+       fabric.beginPath()
+       fabric.moveTo(x0+offset,-H*.2)
+       fabric.bezierCurveTo(x1+offset,y1-offset*.4,x2+offset*.32,y2-offset,x3+offset,H*1.22)
+       fabric.stroke()
+     }
+   }
+   fabric.restore()
+ }
+}
 function paintOrbit(time){
  const t=heroT,w=stage.clientWidth,h=stage.clientHeight,m=w<=760,slow=reduce.matches&&!playing
  if(slow)time=0
+ paintSilk(reduce.matches?0:time,w,h,t)
  typeLine(time)
  one('.veil').style.transform='scale('+(1.05+t*.12)+') translate('+px*1.6+'%,'+py*1.4+'%)'
  const grid=E(t,.11,.5),zoom=E(t,.59,.94),alpha=1-E(t,.05,.27),mix=(a,b,u)=>a+(b-a)*u
